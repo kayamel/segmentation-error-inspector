@@ -8,6 +8,8 @@ Bu araç, ikili bir tahmin maskesini referans (ground truth) maskesiyle karşıl
 
 Yalnızca standart kütüphane, `numpy` ve `Pillow` kullanır.
 
+![Segmentasyon Hata Senaryoları](docs/error_scenarios.png)
+
 ## Hata Teşhis Kategorileri
 
 `gt_area = TP + FN` ve `pred_area = TP + FP` olsun. Kurallar bu sırayla kontrol edilir:

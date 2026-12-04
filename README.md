@@ -8,6 +8,8 @@ This tool compares a binary prediction mask against a ground-truth mask. It spli
 
 It depends only on the standard library, `numpy` and `Pillow`.
 
+![Segmentation Error Scenarios](docs/error_scenarios.png)
+
 ## Error Diagnosis Categories
 
 Let `gt_area = TP + FN` and `pred_area = TP + FP`. Rules are checked in this order:
