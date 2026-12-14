@@ -1,6 +1,6 @@
-﻿# segmentation-error-inspector
+# segmentation-error-inspector
 
-[TÃ¼rkÃ§e DokÃ¼mantasyon](README.tr.md)
+[Türkçe Dokümantasyon](README.tr.md)
 
 A single mean Dice or IoU score does not tell you where a segmentation model fails. A model that misses every small lesion, one that draws object boundaries too wide, and one that hallucinates blobs on empty background can all end up with the same number. This is a common situation with medical and satellite imagery, where objects are small and the background is large.
 
@@ -43,15 +43,15 @@ Edge cases: when both masks are empty, Dice, IoU, Precision and Recall are all 1
 
 ```
 .
-â”œâ”€â”€ cli.py              command line entry point (file mode and demo mode)
-â”œâ”€â”€ requirements.txt    numpy, Pillow
-â”œâ”€â”€ pytest.ini          pytest configuration (adds the project root to the import path)
-â”œâ”€â”€ src/
-â”‚   â”œâ”€â”€ analysis.py     validation, confusion counts, metrics, diagnosis
-â”‚   â””â”€â”€ overlay.py      error overlay rendering
-â””â”€â”€ tests/
-    â”œâ”€â”€ test_analysis.py
-    â””â”€â”€ test_overlay.py overlay and CLI file-mode tests
+├── cli.py              command line entry point (file mode and demo mode)
+├── requirements.txt    numpy, Pillow
+├── pytest.ini          pytest configuration (adds the project root to the import path)
+├── src/
+│   ├── analysis.py     validation, confusion counts, metrics, diagnosis
+│   └── overlay.py      error overlay rendering
+└── tests/
+    ├── test_analysis.py
+    └── test_overlay.py overlay and CLI file-mode tests
 ```
 
 ## Getting Started
